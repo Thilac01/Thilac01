@@ -21,7 +21,7 @@ I am a Mechanical Engineering undergraduate at the University of Peradeniya with
 
 My work explores the intersection of mechanical systems, machine intelligence, and reliable distributed computing. I am particularly interested in developing autonomous systems capable of operating reliably under uncertainty and real-world constraints.
 
-- Research Apprentice at WSO2
+- Independent research help of Choreo Labs
 - Aerodynamics Lead at Optimum Racing — Formula Student
 - GPA: 3.84/4.00
 - Expected graduation: 2028
