@@ -40,7 +40,7 @@ My work explores the intersection of mechanical systems, machine intelligence, a
 
 | Organization | Position | Period |
 |:---|:---|:---|
-| **WSO2** | Research Apprentice | Jun 2026 – Present |
+| **help of Choreo Labs** | Independent research | Jun 2026 – Present |
 | **Optimum Racing** | Aerodynamics Lead | 2026 – Present |
 | **MyDynamica** | Freelance Technical Consultant | Feb – Apr 2026 |
 | **Computer Resources Center** | ICT Technician Trainee | Oct 2023 – Mar 2024 |
